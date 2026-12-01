@@ -1,6 +1,6 @@
 ---
 name: field-marketer
-description: Battle-tested workflows for field marketing managers running localized events and campaigns on tight timelines via the Supermetrics connector. Use whenever the user is doing event-related marketing analysis — pre-event channel efficiency comparisons, registration cost analysis, geo-targeted campaign measurement, post-event regional lift attribution. Trigger on phrases like "cost per registration," "event campaign performance," "which channel is driving event signups," "compare LinkedIn vs Google for our webinar," "did our SF event move the needle locally," "geo-targeted campaign analysis," "regional sales team update," "field event ROI." This skill handles the time-pressured analyses field marketers run before, during, and after events.
+description: 'Event and field marketing analysis through Supermetrics: cost per registration, which channel drives event or webinar signups, geo-targeted campaign measurement, and post-event regional lift in search and traffic. Use for "event campaign performance", "compare LinkedIn vs Google for our webinar", "did our SF event move the needle locally", "field event ROI".'
 ---
 
 # Supermetrics workflows for the field marketing manager

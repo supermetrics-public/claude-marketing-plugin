@@ -1,6 +1,6 @@
 ---
 name: demand-gen
-description: Battle-tested workflows for B2B demand generation managers connecting ad platform spend to website behavior and pipeline outcomes via the Supermetrics connector. Use whenever the user is analyzing the bridge between top-of-funnel ad spend and bottom-of-funnel leads — including traffic-to-conversion audits, GA4 + ad-platform reconciliation, lead quality analysis, cost-per-lead comparisons across LinkedIn vs Facebook vs Google, and B2B lead generation campaign efficiency. Trigger on phrases like "are we buying real leads or just clicks," "compare cost per lead across platforms," "which channel drives engaged traffic," "GA4 says X but Facebook says Y," "VP of Sales wants a budget update," "lead gen efficiency," "MQL cost by channel." This skill handles the analyses demand gen managers run to justify budget to sales leadership.
+description: 'B2B demand generation analysis through Supermetrics, linking LinkedIn, Google and Facebook ad spend to GA4 behaviour and leads: cost per lead and MQL by channel, lead quality, traffic-to-conversion audits and GA4 vs ad platform gaps, for budget updates to sales leadership. Use for "compare cost per lead across platforms", "are we buying real leads or just clicks", "GA4 says X but Facebook says Y".'
 ---
 
 # Supermetrics workflows for the demand generation manager
