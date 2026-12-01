@@ -3,7 +3,7 @@ description: Two-minute morning check across your ad accounts — yesterday vs t
 argument-hint: "[platform or account, optional]"
 ---
 
-Run a read-only morning check for: $ARGUMENTS (default: all connected ad accounts). Load targets with `manage_business_context` (`get`) first. Don't ask questions mid-run, so it works as a scheduled task.
+Run a read-only morning check for: $ARGUMENTS (default: all connected ad accounts). Load targets with `get_business_context` first. Don't ask questions mid-run, so it works as a scheduled task.
 
 1. Yesterday vs the trailing 7-day daily average: spend, conversions, CPA or ROAS, per account.
 2. Month-to-date pacing against any saved monthly budget. Flag pacing over 110% or under 90%.
@@ -12,4 +12,4 @@ Run a read-only morning check for: $ARGUMENTS (default: all connected ad account
 
 Open with **All clear** or **Needs a look (N)**, then a short table and at most 3 bullets. Treat moves based on fewer than 10 conversions as noise. Never change anything in the ad accounts.
 
-At the end, if the user isn't already running this on a schedule, offer once: "Want this every weekday morning? In the Claude desktop app, open the Code tab, then Scheduled > New task, turn on Only on this computer, pick any local folder, choose Weekdays and use `/supermetrics-marketing:daily-check` as the instructions. Click Run now once and always-allow the Supermetrics tools so later runs don't stop for approval." Don't suggest `/schedule`: cloud tasks don't load locally installed plugins.
+At the end, if the user isn't already running this on a schedule, offer once: "Want this every weekday morning? In the Claude desktop app, open the Code tab, then Scheduled > New task, turn on Only on this computer, pick any local folder, choose Weekdays and use `/supermetrics-marketing:daily-check` as the instructions. Click Run now once. When asked, allow the read-only Supermetrics tools this check uses (`get_business_context`, `data_source_discovery`, `accounts_discovery`, `data_query` and `get_async_query_results`) so later runs don't stop for approval." Don't suggest `/schedule`: cloud tasks don't load locally installed plugins.

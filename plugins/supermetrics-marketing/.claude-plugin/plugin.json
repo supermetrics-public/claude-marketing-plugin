@@ -2,7 +2,7 @@
   "name": "supermetrics-marketing",
   "displayName": "Supermetrics Ads & Marketing Analytics",
   "description": "Marketing reporting and advertising analytics for PPC, paid social and SEO across Google Ads, Meta Ads (Facebook, Instagram), GA4, Search Console, TikTok, LinkedIn, Amazon Ads, Shopify, HubSpot and 150+ sources. Track ROAS and attribution, find wasted spend, check budget pacing and ad fatigue, build client reports and live dashboards for agencies, and manage Google Ads, Meta, TikTok and LinkedIn campaigns. Analysis is read-only; campaign changes need your OK and new campaigns start paused.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": {
     "name": "Supermetrics",
     "email": "support@supermetrics.com",
