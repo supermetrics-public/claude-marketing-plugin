@@ -1,6 +1,6 @@
 ---
 name: content-marketer
-description: Battle-tested workflows for content marketing managers diagnosing landing page performance and analyzing paid promotion of content assets via the Supermetrics connector. Use whenever the user is analyzing content engagement, page-level conversion, content asset ROI, or paid content promotion efficiency. Trigger on phrases like "which landing pages are leaking traffic," "high bounce rate on my top pages," "content audit," "which ebook is converting," "should I put more budget behind this whitepaper," "rank our gated content by engagement," "the web team needs a list of pages to fix," "content ROI by asset." This skill helps content marketers prove the ROI of expensive content and document the fixes their web/UX team needs to make.
+description: 'Content marketing analysis through Supermetrics: landing page traffic, bounce and conversion, content audits, ROI of gated content (ebooks, whitepapers) by asset, paid promotion efficiency, and a fix list for the web team. Use for "which landing pages are leaking traffic", "content audit", "which ebook is converting", "content ROI by asset".'
 ---
 
 # Supermetrics workflows for the content marketing manager

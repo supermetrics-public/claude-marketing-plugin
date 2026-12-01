@@ -1,6 +1,6 @@
 ---
 name: marketing-leader
-description: Battle-tested workflows for marketing analytics and leadership work — quarterly executive overviews, multi-channel budget pacing and forecasting, and cross-platform ROAS benchmarking — using the Supermetrics connector. Use whenever the user is doing macro-level marketing analysis or executive reporting rather than daily campaign work. Trigger on phrases like "90-day overview," "quarterly review," "budget pacing," "are we on track to hit our spend target," "forecast month-end conversions," "ROAS by platform," "which channel deserves more budget," "deck for the CMO," "executive summary," "marketing performance report." Also trigger when the user mentions building a presentation, slide deck, or board-ready document from marketing data, even if they don't say "Supermetrics" — these are leadership deliverables that benefit from the structured workflows in this skill.
+description: 'Executive marketing reporting through Supermetrics: 90-day or quarterly cross-channel overviews, budget pacing and month-end forecasts, ROAS by platform and where to move budget, and board- or CMO-ready decks. Use for "quarterly review", "are we on track to hit our spend target", "which channel deserves more budget", "deck for the CMO".'
 ---
 
 # Supermetrics workflows for marketing analytics and leadership

@@ -1,6 +1,6 @@
 ---
 name: ecommerce-marketer
-description: Battle-tested workflows for ecommerce marketers running paid acquisition campaigns where direct revenue attribution is the whole point — blended ROAS analysis across Google Ads and Facebook Ads, day-of-week purchase pattern analysis, and promotional campaign anomaly detection during high-stakes sales periods like Black Friday — via the Supermetrics connector. Use whenever the user is doing ecommerce paid media analysis or running a high-stakes promotional campaign that needs daily monitoring. Trigger on phrases like "blended ROAS," "purchase conversion value," "which day of week converts best," "Black Friday performance," "BFCM," "cost per purchase is spiking," "ad set anomaly," "Q4 promo campaign," "ROAS dropped overnight," "alert the media buying team." This skill handles the analyses that have to happen daily during a promo, and the post-mortem analyses after.
+description: 'Ecommerce paid media analysis through Supermetrics where revenue is the goal: blended ROAS across Google Ads and Meta Ads, purchase value and cost per purchase, day-of-week patterns, and daily anomaly checks during promos like Black Friday (BFCM), plus post-mortems. Use for "blended ROAS", "ROAS dropped overnight", "which day converts best", "Black Friday performance".'
 ---
 
 # Supermetrics workflows for the ecommerce marketer
