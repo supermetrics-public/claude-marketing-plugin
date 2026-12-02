@@ -28,4 +28,4 @@ Ignore accounts with less than 1,000 impressions in the week. Treat changes base
 1. One line: "N accounts read, X need a look."
 2. A table, one row per account: client/account, platform, spend, Δ spend, conversions, CPA, Δ CPA, flags. Sort the flagged accounts first.
 3. For the top flagged accounts (at most 10), one line each on the likely cause and the next step.
-4. **Not read:** accounts that failed, and why. If it's an expired login, say the user can reconnect via `/supermetrics-marketing:setup`.
+4. **Not read:** accounts that failed, and why. If it's an expired login, say the user can reconnect via `/supermetrics-marketing:get-started`.

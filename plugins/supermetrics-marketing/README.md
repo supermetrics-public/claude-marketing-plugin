@@ -13,7 +13,7 @@ The Supermetrics connector is included: install the plugin, sign in once, and st
 
 On Claude Code 2.1.275 or later you can do both in one step: `/plugin install supermetrics-marketing --marketplace supermetrics-public/claude-marketing-plugin`.
 
-Then run `/supermetrics-marketing:setup`. It signs you in to Supermetrics with OAuth (new users get an account with a 14-day free trial, no credit card needed), shows which platforms are connected, helps you connect one, and runs your first report.
+Then run `/supermetrics-marketing:get-started`. It signs you in to Supermetrics with OAuth (new users get an account with a 14-day free trial, no credit card needed), shows which platforms are connected, helps you connect one, and runs your first report.
 
 > Using claude.ai or the Claude desktop app's chat? Add the [Supermetrics connector](https://claude.ai/directory/cc599e7b-8c59-4e89-9bf0-36d47bb9ec80) from the connector directory.
 
@@ -34,12 +34,14 @@ Then run `/supermetrics-marketing:setup`. It signs you in to Supermetrics with O
 - "Pause the ads with CPA over 2x target after showing me the list."
 - "Turn this weekly report into a live Studio dashboard I can share with my client."
 
-## Slash commands
+## Workflows you can start by name
+
+Type any of these, or just describe what you want and Claude picks the workflow.
 
 | Command | What it does |
 |---|---|
-| `/supermetrics-marketing:setup` | Sign in, check connected platforms, connect one, run a first report |
-| `/supermetrics-marketing:set-targets` | Save your KPIs, targets, budgets and known context; every analysis then uses them |
+| `/supermetrics-marketing:get-started` | Sign in, check connected platforms, connect one, run a first report |
+| `/supermetrics-marketing:business-profile` | Save your KPIs, targets, budgets and known context; every analysis then uses them |
 | `/supermetrics-marketing:daily-check` | Morning check: yesterday vs the 7-day average, pacing, tracking breaks. Can be scheduled |
 | `/supermetrics-marketing:briefing` | Weekly cross-channel briefing: the one priority, what's working, what to ignore |
 | `/supermetrics-marketing:weekly-performance` | Week-over-week review with prioritised actions |
@@ -50,8 +52,11 @@ Then run `/supermetrics-marketing:setup`. It signs you in to Supermetrics with O
 | `/supermetrics-marketing:tracking-check` | Can you trust your conversions? Ad platforms vs GA4 vs store or CRM, plus UTM checks |
 | `/supermetrics-marketing:funnel-audit` | Reconcile what ad platforms report with what GA4 saw |
 | `/supermetrics-marketing:launch-check` | Pre-launch QA: UTMs, landing page speed, redirects, copy length limits |
+| `/supermetrics-marketing:ad-account-audit` | One-off audit of a Google, Meta, Microsoft, LinkedIn, TikTok or Snapchat ad account, findings ranked by severity |
+| `/supermetrics-marketing:marketing-alerts` | Scheduled alerts: metric thresholds, broken landing pages, naming conventions, by email or Slack |
+| `/supermetrics-marketing:social-media-scheduler` | Schedule posts and plan a content calendar for Instagram, Facebook, TikTok, LinkedIn and Google Business Profile |
 | `/supermetrics-marketing:exec-summary` | 90-day cross-channel overview, ready for a deck |
-| `/supermetrics-marketing:share-dashboard` | Turn an analysis into a live Supermetrics Studio dashboard link |
+| `/supermetrics-marketing:studio-dashboards` | Turn an analysis into a live Supermetrics Studio dashboard link |
 | `/supermetrics-marketing:launch-campaign` | Plan and launch a paused campaign on Google, Meta, Microsoft, TikTok or LinkedIn, with your approval at each step |
 
 **Managing several clients?** Ask "how are all my accounts doing?" The portfolio analyst sweeps every connected account and returns one table with the accounts that need attention listed first.
@@ -75,7 +80,8 @@ More skills work alongside these:
 
 | Skill | What it does |
 |---|---|
-| Platform skills | Fields, workflows and pitfalls for one platform: `google-ads` (search terms, Quality Score, impression share, Performance Max), `meta-ads` (attribution windows, frequency, placements, quality rankings), `google-analytics` (channels, UTMs, landing pages, key events), `tiktok` (ads and organic), `linkedin-ads` (cost per lead, job function and seniority), `microsoft-ads`, `amazon-ads`, `google-search-console`, `google-business-profile`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube`, `email-marketing`, `crm-pipeline`, `social-media-publishing` |
+| Platform skills | Fields, workflows and pitfalls for one platform: `google-ads` (search terms, Quality Score, impression share, Performance Max), `meta-ads` (attribution windows, frequency, placements, quality rankings), `google-analytics` (channels, UTMs, landing pages, key events), `tiktok` (ads and organic), `linkedin-ads` (cost per lead, job function and seniority), `microsoft-ads`, `amazon-ads`, `google-search-console`, `google-business-profile`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube`, `email-marketing`, `crm-pipeline` |
+| Social media | `social-media-analytics` (organic results across networks), `social-media-scheduler`, `social-media-publishing`, `social-media-comments` (replies, moderation, Google reviews) |
 | `campaign-management` | Create and edit campaigns, budgets, bids, targeting and ads on Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, Snapchat and ChatGPT Ads |
 | `studio-dashboards` | Publish any analysis as a live Supermetrics Studio dashboard that updates itself |
 | `business-profile` | Saves your targets, budgets and known context, and applies them to every analysis |

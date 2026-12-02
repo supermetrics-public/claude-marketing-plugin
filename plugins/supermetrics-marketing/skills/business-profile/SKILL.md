@@ -18,7 +18,7 @@ If nothing is saved and the analysis depends on a target, ask **one** question (
 
 ## Set up or update the profile
 
-When the user runs `/supermetrics-marketing:set-targets` or asks for setup, ask briefly and only about what's missing:
+When the user runs `/supermetrics-marketing:business-profile` or asks to set targets, ask briefly and only about what's missing:
 1. Business type: ecommerce, B2B lead gen, app, or agency managing clients.
 2. Primary KPI and its target (CPA, ROAS, CPL, MER), plus monthly budget per channel if they pace spend.
 3. Known context Claude should not flag: launches, intentional pauses, tracking changes, seasonality.

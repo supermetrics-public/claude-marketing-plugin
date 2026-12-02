@@ -1,5 +1,6 @@
 ---
-description: Two-minute morning check across your ad accounts — yesterday vs the 7-day average, pacing, non-converting spend and tracking breaks. Safe to schedule.
+name: daily-check
+description: 'Daily check of all connected ad accounts: yesterday vs the 7-day average, budget pacing, non-converting spend and tracking breaks. Safe to run as a scheduled morning task. Use for "daily check", "morning check", "anything wrong with my ads today".'
 argument-hint: "[platform or account, optional]"
 ---
 

@@ -1,5 +1,6 @@
 ---
-description: Month-to-date spend pacing against budget, with a forecast to month end per channel
+name: budget-pacing
+description: 'Budget pacing across ad platforms: month-to-date spend against budget, with a month-end forecast per channel. Analysis only. Use for "budget pacing", "are we on track with spend", "will we overspend this month".'
 argument-hint: "[monthly budget or channel budgets, optional]"
 ---
 
