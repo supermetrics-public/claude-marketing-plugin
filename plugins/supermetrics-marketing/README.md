@@ -71,10 +71,11 @@ You don't need to remember any of these. Describe what you want and Claude picks
 | `field-marketer` | Events and field | Pre-event ROI · Post-event geo-lift · Event portfolio · Event pipeline · Account engagement · Webinar deep dive · Partner events |
 | `ecommerce-marketer` | Ecommerce acquisition | Blended ROAS · Promo anomalies · SKU performance · New vs returning ROAS · AOV and basket · Retention cohorts · Promo planning |
 
-Four more skills work alongside these:
+More skills work alongside these:
 
 | Skill | What it does |
 |---|---|
+| Platform skills | Fields, workflows and pitfalls for one platform: `google-ads` (search terms, Quality Score, impression share, Performance Max), `meta-ads` (attribution windows, frequency, placements, quality rankings), `microsoft-ads`, `amazon-ads`, `google-search-console`, `google-business-profile`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube`, `email-marketing`, `crm-pipeline`, `social-media-publishing` |
 | `campaign-management` | Create and edit campaigns, budgets, bids, targeting and ads on Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, Snapchat and ChatGPT Ads |
 | `studio-dashboards` | Publish any analysis as a live Supermetrics Studio dashboard that updates itself |
 | `business-profile` | Saves your targets, budgets and known context, and applies them to every analysis |
