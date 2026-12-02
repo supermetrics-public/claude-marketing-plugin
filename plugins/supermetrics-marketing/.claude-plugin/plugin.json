@@ -1,8 +1,8 @@
 {
   "name": "supermetrics-marketing",
   "displayName": "Supermetrics Ads & Marketing Analytics",
-  "description": "Marketing reporting, advertising analytics, social media scheduling and posting for PPC, paid social, SEO and organic social: Google Ads, Meta Ads (Facebook, Instagram), GA4, Search Console, TikTok, LinkedIn, Shopify, HubSpot, 150+ more. Weekly reports, daily checks, account audits and alerts: ROAS, search terms, wasted spend, budget pacing, ad fatigue. Agency client reports and dashboards; manage ad campaigns, reply to comments. Read-only analysis; changes need your OK.",
-  "version": "1.2.4",
+  "description": "Google Ads, Meta Ads (Facebook, Instagram), GA4, TikTok Ads, LinkedIn Ads, Search Console, Shopify, HubSpot, 150+ more: advertising analytics, marketing reporting, PPC, paid social, SEO, organic social. Social media scheduling and posting: schedule social posts, reply to comments. Weekly reports, daily checks, audits and alerts: ROAS, search terms, wasted spend, budget pacing, ad fatigue. Agency client reports, dashboards, campaign management. Read-only analysis; changes need your OK.",
+  "version": "1.2.5",
   "author": {
     "name": "Supermetrics",
     "email": "support@supermetrics.com",

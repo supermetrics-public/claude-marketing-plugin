@@ -80,7 +80,7 @@ More skills work alongside these:
 
 | Skill | What it does |
 |---|---|
-| Platform skills | Fields, workflows and pitfalls for one platform: `google-ads` (search terms, Quality Score, impression share, Performance Max), `meta-ads` (attribution windows, frequency, placements, quality rankings), `google-analytics` (channels, UTMs, landing pages, key events), `tiktok` (ads and organic), `linkedin-ads` (cost per lead, job function and seniority), `microsoft-ads`, `amazon-ads`, `google-search-console`, `google-business-profile`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube`, `email-marketing`, `crm-pipeline` |
+| Platform skills | Fields, workflows and pitfalls for one platform: `google-ads` (Quality Score, impression share, Performance Max), `search-terms` (search term reports and negative keywords for Google and Microsoft Ads), `meta-ads` (attribution windows, frequency, placements, quality rankings), `google-analytics` (channels, UTMs, landing pages, key events), `tiktok` (ads and organic), `linkedin-ads` (cost per lead, job function and seniority), `microsoft-ads`, `amazon-ads`, `google-search-console`, `google-business-profile`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube`, `email-marketing`, `crm-pipeline` |
 | Social media | `social-media-analytics` (organic results across networks), `social-media-scheduler`, `social-media-publishing`, `social-media-comments` (replies, moderation, Google reviews) |
 | `campaign-management` | Create and edit campaigns, budgets, bids, targeting and ads on Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, Snapchat and ChatGPT Ads |
 | `studio-dashboards` | Publish any analysis as a live Supermetrics Studio dashboard that updates itself |
