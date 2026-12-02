@@ -1,5 +1,6 @@
 ---
-description: Plan and launch a paused campaign on Google Ads, Meta Ads, Microsoft Ads, TikTok Ads or LinkedIn Ads, with your approval at each step
+name: launch-campaign
+description: 'Plan and launch a new ad campaign step by step on Google Ads, Meta Ads, Microsoft Ads, TikTok Ads or LinkedIn Ads: created paused, with approval at each step. Use for "launch a campaign", "create a Google Ads campaign", "set up a Meta campaign".'
 argument-hint: "<platform, goal, budget, landing page>"
 ---
 

@@ -1,5 +1,6 @@
 ---
-description: Week-over-week performance review across your connected ad platforms, with what changed and what to do about it
+name: weekly-performance
+description: 'Weekly performance report across connected ad platforms: week-over-week changes, why they happened and what to do next. Use for "weekly report", "weekly performance review", "how did our ads do last week".'
 argument-hint: "[platform or account, optional]"
 ---
 

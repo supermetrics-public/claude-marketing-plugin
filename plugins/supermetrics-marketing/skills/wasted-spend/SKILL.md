@@ -1,5 +1,6 @@
 ---
-description: Find ad spend that isn't converting — zero-conversion campaigns, ads, search terms, products and regions — and estimate the saving
+name: wasted-spend
+description: 'Wasted ad spend audit across connected ad platforms: zero-conversion campaigns, ads, search terms, products and regions, with the monthly saving if cut. Analysis only. Use for "wasted spend", "where am I wasting money on ads", "negative keywords".'
 argument-hint: "[platform or date range, optional]"
 ---
 

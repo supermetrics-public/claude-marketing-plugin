@@ -1,5 +1,6 @@
 ---
-description: Check whether conversion tracking can be trusted — ad platforms vs GA4 vs your store or CRM, implausible CPAs and broken UTMs
+name: tracking-check
+description: 'Conversion tracking check: ad platforms vs GA4 vs store or CRM, implausible CPAs and broken or stripped UTMs, with a verdict on whether the data can be trusted. Use for "tracking check", "is my conversion tracking broken", "the numbers dont match".'
 argument-hint: "[date range, optional]"
 ---
 

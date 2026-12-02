@@ -13,7 +13,7 @@ These workflows rely on the **Supermetrics connector for Claude**, which pulls l
 
 If they aren't present, the user hasn't signed in to the bundled connector yet (or is on claude.ai without the plugin's connector). Stop and prompt them:
 
-> This workflow needs the Supermetrics connector for Claude to pull your live ad data. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:setup` to connect your platforms.
+> This workflow needs the Supermetrics connector for Claude to pull your live ad data. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >
 > Once signed in, connect at least one ad platform (Google Ads, Facebook Ads, LinkedIn Ads, etc.).
 

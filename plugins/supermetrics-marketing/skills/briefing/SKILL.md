@@ -1,5 +1,6 @@
 ---
-description: Cross-channel weekly briefing — the one thing to fix this week, what's working, and what to ignore
+name: briefing
+description: 'Weekly cross-channel marketing briefing: the one priority to fix this week, what is working and what to ignore, across ads, GA4, Search Console and store or CRM. Use for "weekly briefing", "what should I focus on this week", "marketing summary".'
 argument-hint: "[focus, optional]"
 ---
 

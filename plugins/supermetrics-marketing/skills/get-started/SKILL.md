@@ -36,4 +36,4 @@ Ask what they're optimizing for (target CPA, ROAS or monthly budget). Save it wi
 
 ## 5. Point to what's next
 
-Suggest three questions tailored to what they connected. Mention `/supermetrics-marketing:daily-check` (which can be scheduled), `/supermetrics-marketing:wasted-spend` and `/supermetrics-marketing:briefing`. If they manage several clients, mention the portfolio analyst ("how are all my accounts doing?"). Also say Claude can launch and edit campaigns with their approval (`/supermetrics-marketing:launch-campaign`) and publish any analysis as a live Studio dashboard (`/supermetrics-marketing:share-dashboard`).
+Suggest three questions tailored to what they connected. Mention `/supermetrics-marketing:daily-check` (which can be scheduled), `/supermetrics-marketing:wasted-spend` and `/supermetrics-marketing:briefing`. If they manage several clients, mention the portfolio analyst ("how are all my accounts doing?"). Also say Claude can launch and edit campaigns with their approval (`/supermetrics-marketing:launch-campaign`) and publish any analysis as a live Studio dashboard (`/supermetrics-marketing:studio-dashboards`).

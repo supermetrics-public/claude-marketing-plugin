@@ -13,7 +13,7 @@ These workflows rely on the **Supermetrics connector for Claude**, which pulls l
 
 If they aren't present, prompt the user:
 
-> This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:setup` to connect your platforms.
+> This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >
 > Once signed in, connect the ad platforms you want covered in the analysis.
 

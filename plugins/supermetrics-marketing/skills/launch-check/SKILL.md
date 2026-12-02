@@ -1,5 +1,6 @@
 ---
-description: Pre-launch QA for a campaign — UTM tagging, landing page speed and links, ad copy length limits, domain safety
+name: launch-check
+description: 'Pre-launch QA for ads, no data source needed: UTM tagging, landing page speed and broken links, ad copy character limits and domain safety. Use for "launch check", "check my UTMs", "is this landing page ready".'
 argument-hint: "<landing page URLs and/or ad copy>"
 ---
 
