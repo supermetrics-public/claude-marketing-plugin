@@ -5,7 +5,7 @@ description: LinkedIn company page analytics through Supermetrics — follower g
 
 # LinkedIn company page analytics
 
-Answer organic LinkedIn questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. Publishing posts and replying to comments is covered by the `social-media-publishing` skill; LinkedIn Ads results belong to `performance-marketer`.
+Answer organic LinkedIn questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. Publishing posts and replying to comments is covered by the `social-media-publishing` skill; LinkedIn Ads results belong to `linkedin-ads`.
 
 ## Data source
 

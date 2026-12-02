@@ -1,6 +1,6 @@
 ---
 name: social-media-publishing
-description: Publish and schedule social posts and moderate comments through Supermetrics on Instagram, LinkedIn company pages and Google Business Profile — images, carousels, reels, stories, text and links; reply to, hide or delete comments; answer Google reviews. Use for "schedule Instagram post", "post on LinkedIn", "reply to comments", "best time to post".
+description: 'Publish and schedule social posts and moderate comments through Supermetrics on Instagram, Facebook Pages, TikTok, LinkedIn company pages and Google Business Profile: images, carousels, reels, videos, stories, text and links; reply to, hide or delete comments; answer Google reviews. Use for "schedule Instagram post", "post to Facebook", "reply to comments", "best time to post".'
 ---
 
 # Social media publishing and comments
@@ -14,8 +14,10 @@ Publish, schedule and moderate posts with the `manage_social_media` tool. Posts 
 | Instagram (professional account) | `IGI` (default) | `IMAGE`, `VIDEO` (a reel), `CAROUSEL` (2–10), `STORY` (no caption; `frames` for a sequence) |
 | LinkedIn company page | `LIP` | `TEXT`, `LINK`, `IMAGE`, `CAROUSEL` (2–20 images); no video or stories |
 | Google Business Profile | `GMB` | `TEXT`, `IMAGE` (one image); caption required, up to 1,500 characters |
+| Facebook Page | `FB` | every type; `VIDEO` is a Reel |
+| TikTok business account | `TIKBA` | `IMAGE`, `CAROUSEL`, `VIDEO`; `account_id` is the username. Always runs as a background job, and TikTok reviews each post |
 
-Pass `ds_id: GMB` for Google Business Profile even if the tool's parameter list shows only `IGI` and `LIP`. Get `account_id` from `accounts_discovery` with the same `ds_id`; for Google Business Profile pick a single location. For the exact limits and `platform_options` of each type (Instagram user tags and collaborators, Google event, offer and call-to-action posts), call `supermetrics_guide` with `mode: social_publishing` before the first publish.
+Pass the `ds_id` from the table even if the tool's parameter list shows fewer platforms. Get `account_id` from `accounts_discovery` with the same `ds_id`; for Google Business Profile pick a single location. For the exact limits and `platform_options` of each type (Instagram user tags and collaborators, Google event, offer and call-to-action posts), call `supermetrics_guide` with `mode: social_publishing` before the first publish.
 
 ## Before writing anything
 
@@ -47,10 +49,10 @@ Use `action: publish` with `content_type`, `caption` and one media source:
 
 ## Comments and reviews
 
-- `list_comments` with `media_id` (find recent post IDs with `data_query`: ds_id `IGI`, or `update_id` from `LIP`). Reply with `action: comment` and `comment_id`; hide, unhide or delete with `moderate_comment`; turn comments on or off with `update_post` and `media_id`.
+- `list_comments` with `media_id` (find recent post IDs with `data_query`: ds_id `IGI`, `post_ID` from `FB`, `video_id` from `TIKBA`, or `update_id` from `LIP`; on TikTok, omit `media_id` for the latest posts). Reply with `action: comment` and `comment_id`; hide, unhide or delete with `moderate_comment`; turn comments on or off with `update_post` and `media_id`.
 - LinkedIn can't hide comments, threads replies one level deep and shows commenters as LinkedIn IDs, not names.
 - Google Business Profile: `list_comments` without `media_id` lists the location's reviews with their `rating`. A reply replaces the previous one; deleting removes only your reply, not the review.
 
 ## After writing
 
-Report exactly what was published or scheduled, with the post link or `scheduled_id`. Analyse results later with `data_query` (`IGI` for Instagram posts, `LIP` for LinkedIn page posts, `GMB` for Google Business Profile, see `google-business-profile`).
+Report exactly what was published or scheduled, with the post link or `scheduled_id`. Analyse results later with `data_query` (`IGI` for Instagram posts, `FB` for Facebook Page posts, `TIKBA` for TikTok videos, `LIP` for LinkedIn page posts, `GMB` for Google Business Profile, see `google-business-profile`).
