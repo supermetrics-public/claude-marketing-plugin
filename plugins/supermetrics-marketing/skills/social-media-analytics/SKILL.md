@@ -1,11 +1,11 @@
 ---
 name: social-media-analytics
-description: 'Cross-network organic social media analytics through Supermetrics: compare Instagram, Facebook Pages, TikTok, LinkedIn Pages and YouTube on reach, engagement, follower growth and top posts, plus best time to post. Use for "social media report", "which social network works best", "top posts across channels".'
+description: 'Cross-network organic social media analytics through Supermetrics: compare Instagram, Facebook Pages, TikTok, LinkedIn Pages and YouTube on reach, engagement, follower growth and top posts, plus best time to post. Metrics come from the Supermetrics data_query tool. Use for "social media report", "which social network works best", "top posts across channels".'
 ---
 
 # Social media analytics (cross-network, organic)
 
-Compare organic social results across networks with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For a deep dive on one network, use `instagram`, `facebook-pages`, `tiktok`, `linkedin-pages` or `youtube`; for planning and publishing posts, `social-media-scheduler` and `social-media-publishing`; for replying to comments, `social-media-comments`. Paid social belongs to `meta-ads`, `tiktok` and `linkedin-ads`.
+Compare organic social results across networks with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For a deep dive on one network, use `instagram`, `facebook-pages`, `tiktok`, `linkedin-pages` or `youtube`; for planning and publishing posts, `social-media-scheduler` and `social-media-publishing`; for replying to comments, `social-media-comments`. Paid social belongs to `meta-ads`, `tiktok` and `linkedin-ads`.
 
 ## Data sources
 

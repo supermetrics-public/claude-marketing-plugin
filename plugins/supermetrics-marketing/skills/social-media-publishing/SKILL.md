@@ -5,7 +5,7 @@ description: 'Post to social media now through Supermetrics on Instagram, Facebo
 
 # Social media publishing
 
-Publish posts with the `manage_social_media` tool. Posts go out under the user's brand, so treat every write as public. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. To post later, see `social-media-scheduler`; for comments and reviews, `social-media-comments`; for results across networks, `social-media-analytics`.
+Publish posts with the `manage_social_media` tool. Posts go out under the user's brand, so treat every write as public. Where tools load on demand (claude.ai), a tool search loads the Supermetrics tools; if none can be found, follow the `get-started` skill first. To post later, see `social-media-scheduler`; for comments and reviews, `social-media-comments`; for results across networks, `social-media-analytics`.
 
 ## Platforms
 

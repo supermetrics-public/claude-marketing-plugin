@@ -1,6 +1,6 @@
 ---
 name: wasted-spend
-description: 'Wasted ad spend audit across connected ad platforms: zero-conversion campaigns, ads, search terms, products and regions, with the monthly saving if cut. Analysis only. Use for "wasted spend", "where am I wasting money on ads", "negative keywords".'
+description: 'Wasted ad spend audit across connected ad platforms: zero-conversion campaigns, ads, search terms, products and regions, with the monthly saving if cut. Analysis only. Metrics come from the Supermetrics data_query tool. Use for "wasted spend", "where am I wasting money on ads", "negative keywords".'
 argument-hint: "[platform or date range, optional]"
 ---
 

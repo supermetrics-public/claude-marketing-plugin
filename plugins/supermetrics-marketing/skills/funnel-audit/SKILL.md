@@ -1,6 +1,6 @@
 ---
 name: funnel-audit
-description: 'Funnel audit from ad click to conversion: reconcile what ad platforms report with what GA4 saw, and find where visitors drop off. Use for "funnel audit", "ad platform vs GA4", "where do we lose conversions".'
+description: 'Funnel audit from ad click to conversion: reconcile what ad platforms report with what GA4 saw, and find where visitors drop off. Metrics come from the Supermetrics data_query tool. Use for "funnel audit", "ad platform vs GA4", "where do we lose conversions".'
 argument-hint: "[campaign or date range, optional]"
 ---
 

@@ -1,11 +1,11 @@
 ---
 name: google-ads
-description: 'Google Ads analysis and changes through Supermetrics: Search, Performance Max and Shopping campaigns, search terms and negative keywords, Quality Score, impression share lost to budget or rank, conversion actions, keyword ideas and forecasts, plus budget, bid, keyword and status updates. Use for "Google Ads report", "wasted search terms", "PMax performance".'
+description: 'Google Ads analysis and changes through Supermetrics: Search, Performance Max and Shopping campaigns, search terms and negative keywords, Quality Score, impression share lost to budget or rank, conversion actions, keyword ideas and forecasts, plus budget, bid, keyword and status updates. Metrics come from the Supermetrics data_query tool. Use for "Google Ads report", "wasted search terms", "PMax performance".'
 ---
 
 # Google Ads
 
-Answer Google Ads questions with live data, and make campaign changes when asked. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`.
+Answer Google Ads questions with live data, and make campaign changes when asked. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`.
 
 ## Data source
 

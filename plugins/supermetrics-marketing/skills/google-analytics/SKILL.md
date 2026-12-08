@@ -1,11 +1,11 @@
 ---
 name: google-analytics
-description: 'Google Analytics 4 analysis through Supermetrics: sessions, users and engagement by channel group, source/medium and UTM campaign, landing pages, key events and conversion rates, ecommerce revenue and items, Google Ads cost and ROAS in GA4, and GA4 vs ad platform checks. Use for "GA4 traffic report", "which channels convert", "top landing pages".'
+description: 'Google Analytics 4 analysis through Supermetrics: sessions, users and engagement by channel group, source/medium and UTM campaign, landing pages, key events and conversion rates, ecommerce revenue and items, Google Ads cost and ROAS in GA4, and GA4 vs ad platform checks. Metrics come from the Supermetrics data_query tool. Use for "GA4 traffic report", "which channels convert", "top landing pages".'
 ---
 
 # Google Analytics 4
 
-Answer GA4 questions about traffic, engagement and conversions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For ad spend across platforms, use `performance-marketer`; for B2B ads → GA4 → leads, `demand-gen`; for content and landing page strategy, `content-marketer`; for store revenue, `ecommerce-marketer`.
+Answer GA4 questions about traffic, engagement and conversions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For ad spend across platforms, use `performance-marketer`; for B2B ads → GA4 → leads, `demand-gen`; for content and landing page strategy, `content-marketer`; for store revenue, `ecommerce-marketer`.
 
 ## Data source
 

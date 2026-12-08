@@ -1,6 +1,6 @@
 ---
 name: performance-marketer
-description: 'Campaign-level paid media analysis on Google Ads, Meta (Facebook) Ads, LinkedIn Ads, TikTok Ads and Microsoft Ads through Supermetrics: PPC and paid social week-over-week comparisons, CPA/CTR/CPC, ad fatigue and frequency, creative tests, budget shifts and creative refresh briefs. Use for "my Facebook campaign is underperforming", "which ads should I pause", "rank my ads by CPA".'
+description: 'Campaign-level paid media analysis on Google Ads, Meta (Facebook) Ads, LinkedIn Ads, TikTok Ads and Microsoft Ads through Supermetrics: PPC and paid social week-over-week comparisons, CPA/CTR/CPC, ad fatigue and frequency, creative tests, budget shifts and creative refresh briefs. Metrics come from the Supermetrics data_query tool. Use for "my Facebook campaign is underperforming", "which ads should I pause", "rank my ads by CPA".'
 ---
 
 # Supermetrics workflows for the performance marketer
@@ -9,9 +9,9 @@ This skill helps performance marketers analyze paid campaigns across Google Ads,
 
 ## Required: the Supermetrics connector
 
-These workflows rely on the **Supermetrics connector for Claude**, which pulls live data from connected ad platforms. Before running anything, check that the connector is active — look for Supermetrics tools in this session (e.g. `data_query`, `accounts_discovery`, `field_discovery`).
+These workflows rely on the **Supermetrics connector for Claude**, which pulls live data from connected ad platforms. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it.
 
-If they aren't present, the user hasn't signed in to the bundled connector yet (or is on claude.ai without the plugin's connector). Stop and prompt them:
+If no Supermetrics tools can be found, the user hasn't signed in to the bundled connector yet (or is on claude.ai without the plugin's connector). Stop and prompt them:
 
 > This workflow needs the Supermetrics connector for Claude to pull your live ad data. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >

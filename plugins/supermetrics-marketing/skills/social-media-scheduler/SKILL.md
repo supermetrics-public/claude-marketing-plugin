@@ -5,7 +5,7 @@ description: 'Schedule social media posts through Supermetrics for Instagram, Fa
 
 # Social media scheduler
 
-Schedule posts with the `manage_social_media` tool: a publish call with `publish_at`. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. Platforms, content types and media options are the same as for posting now; see `social-media-publishing`. For comments, see `social-media-comments`.
+Schedule posts with the `manage_social_media` tool: a publish call with `publish_at`. Where tools load on demand (claude.ai), a tool search loads the Supermetrics tools; if none can be found, follow the `get-started` skill first. Platforms, content types and media options are the same as for posting now; see `social-media-publishing`. For comments, see `social-media-comments`.
 
 ## Before scheduling
 

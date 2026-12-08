@@ -1,6 +1,6 @@
 ---
 name: field-marketer
-description: 'Event and field marketing analysis through Supermetrics: cost per registration, which channel drives event or webinar signups, geo-targeted campaign measurement, and post-event regional lift in search and traffic. Use for "event campaign performance", "compare LinkedIn vs Google for our webinar", "did our SF event move the needle locally", "field event ROI".'
+description: 'Event and field marketing analysis through Supermetrics: cost per registration, which channel drives event or webinar signups, geo-targeted campaign measurement, and post-event regional lift in search and traffic. Metrics come from the Supermetrics data_query tool. Use for "event campaign performance", "compare LinkedIn vs Google for our webinar", "did our SF event move the needle locally", "field event ROI".'
 ---
 
 # Supermetrics workflows for the field marketing manager
@@ -11,7 +11,7 @@ This skill helps field marketing managers running localized events — webinars,
 
 These workflows rely on the **Supermetrics connector for Claude**. Pre-event analysis needs ad platform data (LinkedIn Ads, Google Ads, Facebook Ads). Post-event geo analysis additionally benefits from geo-targeting being set up so regional data is available.
 
-Before running anything, check that the connector is active — look for Supermetrics tools (`data_query`, `accounts_discovery`, etc.). If they aren't present, prompt the user:
+Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it. If no Supermetrics tools can be found, prompt the user:
 
 > This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >

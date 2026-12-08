@@ -1,11 +1,11 @@
 ---
 name: email-marketing
-description: Email and SMS marketing performance through Supermetrics across Klaviyo, Mailchimp, HubSpot marketing emails, ActiveCampaign and Brevo — opens, clicks, unsubscribes, revenue per recipient, flows vs campaigns, list growth. Use for "Klaviyo flows vs campaigns", "which subject lines work", "Mailchimp open rate", "email revenue" and newsletter reports.
+description: Email and SMS marketing performance through Supermetrics across Klaviyo, Mailchimp, HubSpot marketing emails, ActiveCampaign and Brevo — opens, clicks, unsubscribes, revenue per recipient, flows vs campaigns, list growth. Metrics come from the Supermetrics data_query tool. Use for "Klaviyo flows vs campaigns", "which subject lines work", "Mailchimp open rate", "email revenue" and newsletter reports.
 ---
 
 # Email and SMS marketing
 
-Answer email and SMS questions with live data from the user's email platform. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer email and SMS questions with live data from the user's email platform. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data sources
 

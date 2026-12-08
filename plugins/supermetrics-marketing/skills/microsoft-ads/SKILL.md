@@ -1,11 +1,11 @@
 ---
 name: microsoft-ads
-description: Microsoft Advertising (Bing Ads) analysis and changes through Supermetrics — campaign, keyword and search term performance, negative keyword candidates, impression share lost to budget, Bing vs Google Ads comparison, and budget, status, bid and keyword updates. Use for "Bing Ads report", "wasted search spend on Bing", "add negative keywords".
+description: Microsoft Advertising (Bing Ads) analysis and changes through Supermetrics — campaign, keyword and search term performance, negative keyword candidates, impression share lost to budget, Bing vs Google Ads comparison, and budget, status, bid and keyword updates. Metrics come from the Supermetrics data_query tool. Use for "Bing Ads report", "wasted search spend on Bing", "add negative keywords".
 ---
 
 # Microsoft Advertising (Bing Ads)
 
-Answer Microsoft Advertising questions with live data, and make campaign changes when asked. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer Microsoft Advertising questions with live data, and make campaign changes when asked. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data source
 

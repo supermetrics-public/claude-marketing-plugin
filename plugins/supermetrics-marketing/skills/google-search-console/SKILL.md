@@ -1,11 +1,11 @@
 ---
 name: google-search-console
-description: Google Search Console and SEO analysis through Supermetrics — organic clicks, impressions, CTR and average position by query, page, device and country, branded vs non-branded search, pages losing traffic, and quick-win keywords. Use for SEO audits, "why did organic traffic drop", "which queries rank on page 2", and Search Console reporting.
+description: Google Search Console and SEO analysis through Supermetrics — organic clicks, impressions, CTR and average position by query, page, device and country, branded vs non-branded search, pages losing traffic, and quick-win keywords. Metrics come from the Supermetrics data_query tool. Use for SEO audits, "why did organic traffic drop", "which queries rank on page 2", and Search Console reporting.
 ---
 
 # Google Search Console and SEO
 
-Answer organic search questions with live Search Console data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer organic search questions with live Search Console data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data source
 

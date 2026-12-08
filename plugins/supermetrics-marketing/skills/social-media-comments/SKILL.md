@@ -5,7 +5,7 @@ description: 'Social media comment and review management through Supermetrics on
 
 # Social media comments and reviews
 
-Read, answer and moderate comments with the `manage_social_media` tool. Replies are public and posted under the user's brand. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For posting, see `social-media-publishing` and `social-media-scheduler`.
+Read, answer and moderate comments with the `manage_social_media` tool. Replies are public and posted under the user's brand. Where tools load on demand (claude.ai), a tool search loads the Supermetrics tools; if none can be found, follow the `get-started` skill first. For posting, see `social-media-publishing` and `social-media-scheduler`.
 
 ## Before replying
 

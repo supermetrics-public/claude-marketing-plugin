@@ -1,11 +1,11 @@
 ---
 name: tiktok
-description: 'TikTok analysis through Supermetrics: TikTok Ads spend, CPA and ROAS by campaign, ad group and ad, video views and watch time, creative fatigue, Smart+ and Spark Ads, plus organic video views, followers, engagement, top videos and ads vs organic. Use for "TikTok Ads report", "best TikTok videos", "are my TikTok ads fatiguing".'
+description: 'TikTok analysis through Supermetrics: TikTok Ads spend, CPA and ROAS by campaign, ad group and ad, video views and watch time, creative fatigue, Smart+ and Spark Ads, plus organic video views, followers, engagement, top videos and ads vs organic. Metrics come from the Supermetrics data_query tool. Use for "TikTok Ads report", "best TikTok videos", "are my TikTok ads fatiguing".'
 ---
 
 # TikTok (ads and organic)
 
-Answer TikTok Ads and organic TikTok questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`; for campaign changes, `campaign-management`. Meta and organic Instagram belong to `meta-ads` and `instagram`.
+Answer TikTok Ads and organic TikTok questions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`; for campaign changes, `campaign-management`. Meta and organic Instagram belong to `meta-ads` and `instagram`.
 
 ## Data sources
 

@@ -1,6 +1,6 @@
 ---
 name: roas-report
-description: 'ROAS report for ecommerce advertisers: blended and per-channel return on ad spend with day-of-week patterns. Use for "ROAS report", "blended ROAS", "which channel has the best ROAS".'
+description: 'ROAS report for ecommerce advertisers: blended and per-channel return on ad spend with day-of-week patterns. Metrics come from the Supermetrics data_query tool. Use for "ROAS report", "blended ROAS", "which channel has the best ROAS".'
 argument-hint: "[date range, optional]"
 ---
 

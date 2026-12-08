@@ -5,7 +5,7 @@ description: 'Marketing alerts and scheduled monitors through Supermetrics: metr
 
 # Marketing alerts and monitors
 
-Set up scheduled checks that notify the user when something needs attention, and manage existing ones. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For a one-off review of an account, use `ad-account-audit`; for custom analysis, `performance-marketer` or the platform skills (`google-ads`, `meta-ads`, `linkedin-ads`, `tiktok`, `microsoft-ads`). To fix what a monitor flags, use `campaign-management`.
+Set up scheduled checks that notify the user when something needs attention, and manage existing ones. Where tools load on demand (claude.ai), a tool search loads the Supermetrics tools; if none can be found, follow the `get-started` skill first. For a one-off review of an account, use `ad-account-audit`; for custom analysis, `performance-marketer` or the platform skills (`google-ads`, `meta-ads`, `linkedin-ads`, `tiktok`, `microsoft-ads`). To fix what a monitor flags, use `campaign-management`.
 
 ## How it works
 

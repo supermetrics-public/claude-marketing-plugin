@@ -1,11 +1,11 @@
 ---
 name: crm-pipeline
-description: Connect ad spend to CRM outcomes through Supermetrics — HubSpot, Salesforce, Pipedrive and Zoho CRM leads, MQLs, deals, pipeline and revenue by source or campaign, combined with ad platform spend for cost per MQL, cost per opportunity and pipeline ROAS. Use for "HubSpot deals by source", "Salesforce opportunities by campaign", "cost per MQL".
+description: Connect ad spend to CRM outcomes through Supermetrics — HubSpot, Salesforce, Pipedrive and Zoho CRM leads, MQLs, deals, pipeline and revenue by source or campaign, combined with ad platform spend for cost per MQL, cost per opportunity and pipeline ROAS. Metrics come from the Supermetrics data_query tool. Use for "HubSpot deals by source", "Salesforce opportunities by campaign", "cost per MQL".
 ---
 
 # CRM pipeline and ad spend
 
-Answer "which marketing spend turns into pipeline and revenue" by pairing CRM data with ad platform spend. For broader B2B workflows (lead quality, GA4 reconciliation, budget updates for sales leadership), use the `demand-gen` skill. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer "which marketing spend turns into pipeline and revenue" by pairing CRM data with ad platform spend. For broader B2B workflows (lead quality, GA4 reconciliation, budget updates for sales leadership), use the `demand-gen` skill. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data sources
 

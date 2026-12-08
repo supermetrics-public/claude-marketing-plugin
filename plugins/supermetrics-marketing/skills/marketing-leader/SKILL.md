@@ -1,6 +1,6 @@
 ---
 name: marketing-leader
-description: 'Executive marketing reporting through Supermetrics: 90-day or quarterly cross-channel overviews, budget pacing and month-end forecasts, ROAS by platform and where to move budget, and board- or CMO-ready decks. Use for "quarterly review", "are we on track to hit our spend target", "which channel deserves more budget", "deck for the CMO".'
+description: 'Executive marketing reporting through Supermetrics: 90-day or quarterly cross-channel overviews, budget pacing and month-end forecasts, ROAS by platform and where to move budget, and board- or CMO-ready decks. Metrics come from the Supermetrics data_query tool. Use for "quarterly review", "are we on track to hit our spend target", "which channel deserves more budget", "deck for the CMO".'
 ---
 
 # Supermetrics workflows for marketing analytics and leadership
@@ -9,9 +9,9 @@ This skill helps marketing leaders and analysts produce macro-level cross-channe
 
 ## Required: the Supermetrics connector
 
-These workflows rely on the **Supermetrics connector for Claude**, which pulls live data from connected ad platforms. Before running anything, check that the connector is active — look for Supermetrics tools in this session (`data_query`, `accounts_discovery`, etc.).
+These workflows rely on the **Supermetrics connector for Claude**, which pulls live data from connected ad platforms. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it.
 
-If they aren't present, prompt the user:
+If no Supermetrics tools can be found, prompt the user:
 
 > This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >
