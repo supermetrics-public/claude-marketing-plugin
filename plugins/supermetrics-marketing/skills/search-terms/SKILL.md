@@ -1,11 +1,11 @@
 ---
 name: search-terms
-description: 'Search term analysis for Google Ads and Microsoft Ads (Bing) through Supermetrics: search term reports, wasted spend on terms that never convert, recurring words to exclude, negative keyword ideas, new keywords from converting terms, Performance Max search terms and negatives that block your own keywords. Use for "search term report", "negative keywords", "which searches waste money".'
+description: 'Search term analysis for Google Ads and Microsoft Ads (Bing) through Supermetrics: search term reports, wasted spend on terms that never convert, recurring words to exclude, negative keyword ideas, new keywords from converting terms, Performance Max search terms and negatives that block your own keywords. Metrics come from the Supermetrics data_query tool. Use for "search term report", "negative keywords", "which searches waste money".'
 ---
 
 # Search term analysis
 
-Find what people actually searched before they clicked, what it cost, and which terms to exclude or add. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For the rest of each account, see `google-ads` and `microsoft-ads`; for wasted spend across every platform, `wasted-spend`.
+Find what people actually searched before they clicked, what it cost, and which terms to exclude or add. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For the rest of each account, see `google-ads` and `microsoft-ads`; for wasted spend across every platform, `wasted-spend`.
 
 ## Data sources
 

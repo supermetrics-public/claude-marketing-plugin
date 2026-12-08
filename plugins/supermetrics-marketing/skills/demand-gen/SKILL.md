@@ -1,6 +1,6 @@
 ---
 name: demand-gen
-description: 'B2B demand generation analysis through Supermetrics, linking LinkedIn, Google and Facebook ad spend to GA4 behaviour and leads: cost per lead and MQL by channel, lead quality, traffic-to-conversion audits and GA4 vs ad platform gaps, for budget updates to sales leadership. Use for "compare cost per lead across platforms", "are we buying real leads or just clicks", "GA4 says X but Facebook says Y".'
+description: 'B2B demand generation analysis through Supermetrics, linking LinkedIn, Google and Facebook ad spend to GA4 behaviour and leads: cost per lead and MQL by channel, lead quality, traffic-to-conversion audits and GA4 vs ad platform gaps, for budget updates to sales leadership. Metrics come from the Supermetrics data_query tool. Use for "compare cost per lead across platforms", "are we buying real leads or just clicks", "GA4 says X but Facebook says Y".'
 ---
 
 # Supermetrics workflows for the demand generation manager
@@ -11,7 +11,7 @@ This skill helps B2B demand generation managers connect top-of-funnel ad spend t
 
 These workflows rely on the **Supermetrics connector for Claude** and specifically need both ad platform data (LinkedIn Ads, Facebook Ads, Google Ads) and web analytics (Google Analytics 4) to be connected. Demand gen analysis falls apart without both.
 
-Before running anything, check that the connector is active — look for Supermetrics tools in this session (`data_query`, `accounts_discovery`, etc.). If they aren't present, prompt the user:
+Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it. If no Supermetrics tools can be found, prompt the user:
 
 > This workflow needs the Supermetrics connector for Claude to pull both your ad platform data and Google Analytics 4. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >

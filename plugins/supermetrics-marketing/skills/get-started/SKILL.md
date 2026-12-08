@@ -11,7 +11,7 @@ Take the user from install to their first real answer in as few turns as possibl
 
 Call `manage_user_and_team` with `action: get_info`.
 
-- **Tool not available or auth error:** the bundled `supermetrics` connector isn't signed in. Tell the user:
+- **Tool not found (where tools load on demand, as in claude.ai, after a tool search for it) or auth error:** the bundled `supermetrics` connector isn't signed in. Tell the user:
   > Run `/mcp`, select **plugin:supermetrics-marketing:supermetrics** and sign in with your Supermetrics account. No account? Signing in creates one with a 14-day free trial, no credit card needed.
   >
   > In claude.ai chat, add the connector from https://claude.ai/directory/cc599e7b-8c59-4e89-9bf0-36d47bb9ec80 instead.

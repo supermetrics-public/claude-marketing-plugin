@@ -1,6 +1,6 @@
 ---
 name: weekly-performance
-description: 'Weekly performance report across connected ad platforms: week-over-week changes, why they happened and what to do next. Use for "weekly report", "weekly performance review", "how did our ads do last week".'
+description: 'Weekly performance report across connected ad platforms: week-over-week changes, why they happened and what to do next. Metrics come from the Supermetrics data_query tool. Use for "weekly report", "weekly performance review", "how did our ads do last week".'
 argument-hint: "[platform or account, optional]"
 ---
 

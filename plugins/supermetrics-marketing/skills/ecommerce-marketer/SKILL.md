@@ -1,6 +1,6 @@
 ---
 name: ecommerce-marketer
-description: 'Ecommerce paid media analysis through Supermetrics where revenue is the goal: blended ROAS across Google Ads and Meta Ads, purchase value and cost per purchase, day-of-week patterns, and daily anomaly checks during promos like Black Friday (BFCM), plus post-mortems. Use for "blended ROAS", "ROAS dropped overnight", "which day converts best", "Black Friday performance".'
+description: 'Ecommerce paid media analysis through Supermetrics where revenue is the goal: blended ROAS across Google Ads and Meta Ads, purchase value and cost per purchase, day-of-week patterns, and daily anomaly checks during promos like Black Friday (BFCM), plus post-mortems. Metrics come from the Supermetrics data_query tool. Use for "blended ROAS", "ROAS dropped overnight", "which day converts best", "Black Friday performance".'
 ---
 
 # Supermetrics workflows for the ecommerce marketer
@@ -13,7 +13,7 @@ The stakes spike around promotional campaigns — Black Friday, Cyber Monday, ho
 
 These workflows rely on the **Supermetrics connector for Claude**. The core workflows need your main ad platforms (typically Google Ads and Facebook Ads) with purchase conversion tracking properly configured (conversion value populated, not just purchase count).
 
-Before running anything, check that the connector is active — look for Supermetrics tools (`data_query`, `accounts_discovery`, etc.). If they aren't present, prompt the user:
+Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it. If no Supermetrics tools can be found, prompt the user:
 
 > This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >

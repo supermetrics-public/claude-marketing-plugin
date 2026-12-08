@@ -1,11 +1,11 @@
 ---
 name: facebook-pages
-description: Organic Facebook Page analytics through Supermetrics — page followers, views, visits, post engagement, reactions, top posts, video and reels performance. Use for "Facebook Insights", "Facebook page performance", "which posts did best on Facebook" and organic social reporting. Paid Meta Ads results belong to the meta-ads skill.
+description: Organic Facebook Page analytics through Supermetrics — page followers, views, visits, post engagement, reactions, top posts, video and reels performance. Metrics come from the Supermetrics data_query tool. Use for "Facebook Insights", "Facebook page performance", "which posts did best on Facebook" and organic social reporting. Paid Meta Ads results belong to the meta-ads skill.
 ---
 
 # Facebook Page analytics
 
-Answer organic Facebook Page questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer organic Facebook Page questions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data source
 

@@ -1,11 +1,11 @@
 ---
 name: google-business-profile
-description: Google Business Profile (formerly Google My Business) local analytics through Supermetrics — calls, direction requests, website clicks, Maps and Search views, search terms, reviews and star ratings by location. Use for local SEO, multi-location comparisons, "how many calls did we get", review monitoring, and posting or review replies.
+description: Google Business Profile (formerly Google My Business) local analytics through Supermetrics — calls, direction requests, website clicks, Maps and Search views, search terms, reviews and star ratings by location. Metrics come from the Supermetrics data_query tool. Use for local SEO, multi-location comparisons, "how many calls did we get", review monitoring, and posting or review replies.
 ---
 
 # Google Business Profile
 
-Answer local-presence questions with live Google Business Profile data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer local-presence questions with live Google Business Profile data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data source
 

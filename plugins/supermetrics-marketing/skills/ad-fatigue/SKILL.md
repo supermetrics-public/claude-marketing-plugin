@@ -1,6 +1,6 @@
 ---
 name: ad-fatigue
-description: 'Creative fatigue check across Meta, TikTok, LinkedIn and other connected ad platforms: ads with rising frequency and falling CTR that need a creative refresh. Analysis only. Use for "ad fatigue", "which ads need new creative", "creative refresh".'
+description: 'Creative fatigue check across Meta, TikTok, LinkedIn and other connected ad platforms: ads with rising frequency and falling CTR that need a creative refresh. Analysis only. Metrics come from the Supermetrics data_query tool. Use for "ad fatigue", "which ads need new creative", "creative refresh".'
 argument-hint: "[platform, optional]"
 ---
 

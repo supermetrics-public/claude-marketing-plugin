@@ -1,11 +1,11 @@
 ---
 name: youtube
-description: YouTube channel analytics through Supermetrics — views, watch time, subscribers, top videos, Shorts vs long-form, audience retention, traffic sources, demographics and geography, plus public stats for any channel or video. Use for "YouTube analytics", "top videos", "subscriber growth", "Shorts performance" and competitor channel comparisons.
+description: YouTube channel analytics through Supermetrics — views, watch time, subscribers, top videos, Shorts vs long-form, audience retention, traffic sources, demographics and geography, plus public stats for any channel or video. Metrics come from the Supermetrics data_query tool. Use for "YouTube analytics", "top videos", "subscriber growth", "Shorts performance" and competitor channel comparisons.
 ---
 
 # YouTube analytics
 
-Answer YouTube questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer YouTube questions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data sources
 

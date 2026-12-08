@@ -1,6 +1,6 @@
 ---
 name: content-marketer
-description: 'Content marketing analysis through Supermetrics: landing page traffic, bounce and conversion, content audits, ROI of gated content (ebooks, whitepapers) by asset, paid promotion efficiency, and a fix list for the web team. Use for "which landing pages are leaking traffic", "content audit", "which ebook is converting", "content ROI by asset".'
+description: 'Content marketing analysis through Supermetrics: landing page traffic, bounce and conversion, content audits, ROI of gated content (ebooks, whitepapers) by asset, paid promotion efficiency, and a fix list for the web team. Metrics come from the Supermetrics data_query tool. Use for "which landing pages are leaking traffic", "content audit", "which ebook is converting", "content ROI by asset".'
 ---
 
 # Supermetrics workflows for the content marketing manager
@@ -11,7 +11,7 @@ This skill helps content marketing managers prove the ROI of expensive content (
 
 These workflows rely on the **Supermetrics connector for Claude**, primarily for Google Analytics 4 (landing page diagnosis) and ad platforms like LinkedIn Ads and Facebook Ads (paid promotion analysis).
 
-Before running anything, check that the connector is active — look for Supermetrics tools (`data_query`, `accounts_discovery`, etc.). If they aren't present, prompt the user:
+Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it. If no Supermetrics tools can be found, prompt the user:
 
 > This workflow needs the Supermetrics connector for Claude. It ships with this plugin — run `/mcp`, select **supermetrics** and sign in (a free trial account works). Then run `/supermetrics-marketing:get-started` to connect your platforms.
 >

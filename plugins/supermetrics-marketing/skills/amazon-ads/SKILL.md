@@ -1,11 +1,11 @@
 ---
 name: amazon-ads
-description: Amazon Ads reporting through Supermetrics — Sponsored Products, Sponsored Brands and Sponsored Display spend, sales, ACoS and ROAS by campaign, keyword, search term and ASIN, plus Seller Central sales for TACoS and Amazon DSP results. Use for "Amazon ACoS by campaign", "wasted Sponsored Products search terms", "total ACoS".
+description: Amazon Ads reporting through Supermetrics — Sponsored Products, Sponsored Brands and Sponsored Display spend, sales, ACoS and ROAS by campaign, keyword, search term and ASIN, plus Seller Central sales for TACoS and Amazon DSP results. Metrics come from the Supermetrics data_query tool. Use for "Amazon ACoS by campaign", "wasted Sponsored Products search terms", "total ACoS".
 ---
 
 # Amazon Ads
 
-Answer Amazon advertising questions with live data. This is reporting only: Supermetrics cannot create or change Amazon campaigns, so give recommendations the user applies in Amazon. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first.
+Answer Amazon advertising questions with live data. This is reporting only: Supermetrics cannot create or change Amazon campaigns, so give recommendations the user applies in Amazon. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first.
 
 ## Data source
 

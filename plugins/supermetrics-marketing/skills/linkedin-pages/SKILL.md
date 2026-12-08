@@ -1,11 +1,11 @@
 ---
 name: linkedin-pages
-description: LinkedIn company page analytics through Supermetrics — follower growth and demographics by job function, seniority, industry and country, post impressions, clicks, engagement rate, top posts, page views and video views. Use for "LinkedIn page analytics", "LinkedIn follower growth", "best LinkedIn posts" and organic LinkedIn reporting.
+description: LinkedIn company page analytics through Supermetrics — follower growth and demographics by job function, seniority, industry and country, post impressions, clicks, engagement rate, top posts, page views and video views. Metrics come from the Supermetrics data_query tool. Use for "LinkedIn page analytics", "LinkedIn follower growth", "best LinkedIn posts" and organic LinkedIn reporting.
 ---
 
 # LinkedIn company page analytics
 
-Answer organic LinkedIn questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. Publishing posts and replying to comments is covered by the `social-media-publishing` skill; LinkedIn Ads results belong to `linkedin-ads`.
+Answer organic LinkedIn questions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. Publishing posts and replying to comments is covered by the `social-media-publishing` skill; LinkedIn Ads results belong to `linkedin-ads`.
 
 ## Data source
 

@@ -1,11 +1,11 @@
 ---
 name: linkedin-ads
-description: 'LinkedIn Ads analysis and changes through Supermetrics: spend, leads and cost per lead by campaign group, campaign and creative, Lead Gen Forms, job function, seniority, industry and company size, reach and frequency, CRM revenue, plus budget, status and targeting updates. Use for "LinkedIn Ads report", "LinkedIn cost per lead", "who sees our LinkedIn ads".'
+description: 'LinkedIn Ads analysis and changes through Supermetrics: spend, leads and cost per lead by campaign group, campaign and creative, Lead Gen Forms, job function, seniority, industry and company size, reach and frequency, CRM revenue, plus budget, status and targeting updates. Metrics come from the Supermetrics data_query tool. Use for "LinkedIn Ads report", "LinkedIn cost per lead", "who sees our LinkedIn ads".'
 ---
 
 # LinkedIn Ads
 
-Answer LinkedIn Ads questions with live data, and make campaign changes when asked. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`; for B2B cost per lead and MQL across platforms, `demand-gen`; for ad spend against CRM pipeline, `crm-pipeline`. Organic Company Page results belong to `linkedin-pages`.
+Answer LinkedIn Ads questions with live data, and make campaign changes when asked. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. For comparisons across several ad platforms, use `performance-marketer`; for B2B cost per lead and MQL across platforms, `demand-gen`; for ad spend against CRM pipeline, `crm-pipeline`. Organic Company Page results belong to `linkedin-pages`.
 
 ## Data source
 

@@ -1,11 +1,11 @@
 ---
 name: instagram
-description: Instagram analytics through Supermetrics — follower growth, reach, engagement, top posts and reels, stories, best time to post and follower demographics, plus competitor benchmarking on public profiles and hashtags. Use for "Instagram insights", "reels performance", "follower growth" and competitor comparisons.
+description: Instagram analytics through Supermetrics — follower growth, reach, engagement, top posts and reels, stories, best time to post and follower demographics, plus competitor benchmarking on public profiles and hashtags. Metrics come from the Supermetrics data_query tool. Use for "Instagram insights", "reels performance", "follower growth" and competitor comparisons.
 ---
 
 # Instagram analytics
 
-Answer Instagram questions with live data. If the Supermetrics tools aren't available in this session, follow the `get-started` skill first. Publishing or scheduling posts and replying to comments is covered by the `social-media-publishing` skill.
+Answer Instagram questions with live data. Metrics come from the Supermetrics `data_query` tool, after `data_source_discovery` → `accounts_discovery` → `field_discovery`, with `get_async_query_results` when it returns a `schedule_id`. Where tools load on demand (claude.ai), a tool search for `data_query` loads it; if no Supermetrics tools can be found, follow the `get-started` skill first. Publishing or scheduling posts and replying to comments is covered by the `social-media-publishing` skill.
 
 ## Data sources
 
